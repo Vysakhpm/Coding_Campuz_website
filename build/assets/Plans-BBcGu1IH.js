@@ -1,0 +1,1 @@
+import{j as t}from"./index-99TTZlG9.js";import o from"./Home-BHYqZhv-.js";import"./Navbar-BwqXdReD.js";import"./Footer-DEyP6vY_.js";import"./courseCatalog-CC1aUC5K.js";import"./useRevealOnScroll-CiSf9hzV.js";import"./mailto-DTQYz7FI.js";import"./createLucideIcon-DApuOiC1.js";import"./mail-DAdcbo-V.js";function l(){return t.jsx(o,{initialSection:"plans"})}export{l as default};

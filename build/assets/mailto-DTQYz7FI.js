@@ -1,0 +1,1 @@
+const s="codingcampuz@gmail.com",c=({subject:a,body:i,to:o=s})=>{const t=new URLSearchParams;a&&t.set("subject",a),i&&t.set("body",i);const n=t.toString();return n?`mailto:${o}?${n}`:`mailto:${o}`};export{c as b};

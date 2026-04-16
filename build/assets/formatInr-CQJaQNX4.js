@@ -1,0 +1,1 @@
+const u=e=>{const r=Number(e);return!Number.isFinite(r)||r<=0?null:`INR ${r.toLocaleString("en-IN")}`},i=(e,r)=>{const n=Number(e),t=Number(r);return!Number.isFinite(n)||!Number.isFinite(t)||n<=t?null:n-t};export{i as c,u as f};
